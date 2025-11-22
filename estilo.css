@@ -1,0 +1,79 @@
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #111;
+  color: #fff;
+  text-align: center;
+}
+
+.topo .capa {
+  width: 100%;
+  height: 260px;
+  background-size: cover;
+  background-position: center;
+}
+
+.perfil img {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  border: 4px solid #ff7ac4;
+  margin-top: -70px;
+}
+
+h1 {
+  margin-top: 10px;
+  font-size: 28px;
+}
+
+.verificado {
+  color: #ff79c6;
+}
+
+.bio {
+  padding: 10px;
+  opacity: 0.9;
+}
+
+.planos {
+  padding: 20px;
+}
+
+.card {
+  background: #1b1b1b;
+  padding: 15px;
+  border-radius: 14px;
+  margin: 20px auto;
+  width: 90%;
+  max-width: 380px;
+  box-shadow: 0 0 10px #ff7ac4;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 12px;
+}
+
+.btn, .subbtn {
+  display: inline-block;
+  background: #ff7ac4;
+  padding: 10px 20px;
+  color: white;
+  border-radius: 10px;
+  margin-top: 10px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.subplanos {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+footer {
+  padding: 20px;
+  opacity: 0.7;
+}
